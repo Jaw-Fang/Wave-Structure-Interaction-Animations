@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these animations or scripts, please cite them as below."
+title: "Wave-Structure Interaction Animations"
+authors:
+  - family-names: Lee
+    given-names: Jaw-Fang
+    affiliation: "Tainan Hydraulics Laboratory, National Cheng Kung University"
+    email: jflee@mail.ncku.edu.tw
+repository-code: "https://github.com/Jaw-Fang/Wave-Structure-Interaction-Animations"
+license: MIT
+date-released: 2026-12-09

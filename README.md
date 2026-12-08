@@ -1,0 +1,55 @@
+# Wave–Structure Interaction Animations
+
+Animations of water-wave phenomena computed from the theory and programs in the books by
+Jaw-Fang Lee (李兆芳). Each animation is made by the Python script in its folder, so it can be
+reproduced and changed.
+
+本儲存庫收錄李兆芳著作中水波與結構物互制現象的動畫。每支動畫由所在資料夾內的 Python 程式產生，
+讀者可以自行重新產生或修改參數。
+
+## Animations ／ 動畫
+
+| No. | Animation 動畫 | Book and section 書中章節 | Files 檔案 |
+|---|---|---|---|
+| 01 | Water-particle orbits under a progressive wave (linear theory)<br>進行波作用下水粒子的運動軌跡（線性理論） | Book 1, Chapters 2 and 3 (Video Links 2.1 and 3.2, Web Link 3.3)<br>第一本第 2、3 章 | [01_progressive_wave_particle_orbits](01_progressive_wave_particle_orbits) |
+
+Each folder holds the English video (`.mp4`), the Chinese video (`_zh.mp4`), a still frame of each
+(`.png`) and the script (`.py`). The videos are 1920 × 1080, 30 frames per second.
+
+每個資料夾內有英文版影片（`.mp4`）、中文版影片（`_zh.mp4`）、各一張靜態畫面（`.png`）與產生程式（`.py`）。
+影片為 1920 × 1080，每秒 30 格。
+
+## Running the scripts ／ 執行程式
+
+Python 3 with NumPy and Matplotlib, and `ffmpeg` on the PATH:
+
+```
+python progressive_wave_particle_orbits.py            # English
+python progressive_wave_particle_orbits.py --lang zh  # 中文（需要 Noto Sans CJK TC 或 Microsoft JhengHei 字型）
+```
+
+## Books ／ 書籍
+
+1. Lee, J.-F. (2026). *Fundamental Wave Theory for Ocean Structures: Wavemaker Theory, Scattering,
+   Radiation, and Wave–Structure Interaction*. ISBN 979-8-14360-317-2.
+2. Lee, J.-F. (2026). *The Boundary Element Method — An Introduction with Applications to Water Waves*.
+   ISBN 979-8-14398-646-6.
+3. Lee, J.-F. (2026). *Boundary Element Simulation of Nonlinear Wave Generation and Moored Floating
+   Structures*. ISBN 979-8-14741-944-1.
+   Programs: https://github.com/Jaw-Fang/BEM-Numerical-Wave-Tank
+4. 李兆芳。《有限元素法──原理、程式建立、海洋工程應用》。
+   Programs: https://github.com/Jaw-Fang/FEM-Ocean-Engineering
+
+## License ／ 授權
+
+- Scripts (`.py`): MIT License, see [LICENSE](LICENSE).
+- Videos and images (`.mp4`, `.png`): Creative Commons Attribution 4.0 International (CC BY 4.0),
+  https://creativecommons.org/licenses/by/4.0/ . They may be shared and adapted with credit to
+  Jaw-Fang Lee and a link to this repository.
+
+程式採 MIT 授權；影片與圖片採 CC BY 4.0，註明作者李兆芳並附本儲存庫網址即可分享與改作。
+
+## Author ／ 作者
+
+Jaw-Fang Lee (李兆芳), Research Professor, Tainan Hydraulics Laboratory, National Cheng Kung University.
+jflee@mail.ncku.edu.tw
