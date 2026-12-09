@@ -9,9 +9,9 @@ reproduced and changed.
 
 ## Animations ／ 動畫
 
-| No. | Animation 動畫 | Book and section 書中章節 | Files 檔案 |
-|---|---|---|---|
-| 01 | Water-particle orbits under a progressive wave (linear theory)<br>進行波作用下水粒子的運動軌跡（線性理論） | Book 1, Chapters 2 and 3 (Video Links 2.1 and 3.2, Web Link 3.3)<br>第一本第 2、3 章 | [01_progressive_wave_particle_orbits](01_progressive_wave_particle_orbits) |
+| No. | Animation 動畫 | Book and section 書中章節 | YouTube | Files 檔案 |
+|---|---|---|---|---|
+| 01 | Water-particle orbits under a progressive wave (linear theory)<br>進行波作用下水粒子的運動軌跡（線性理論） | Book 1, Chapters 2 and 3 (Video Links 2.1 and 3.2, Web Link 3.3)<br>第一本第 2、3 章 | [English](https://youtu.be/3alVUPq7IPs)<br>[中文](https://youtu.be/3F3lEQLzTSA) | [01_progressive_wave_particle_orbits](01_progressive_wave_particle_orbits) |
 
 Each folder holds the English video (`.mp4`), the Chinese video (`_zh.mp4`), a still frame of each
 (`.png`) and the script (`.py`). The videos are 1920 × 1080, 30 frames per second.
