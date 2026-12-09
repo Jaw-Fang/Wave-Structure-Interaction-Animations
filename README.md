@@ -12,6 +12,7 @@ reproduced and changed.
 | No. | Animation 動畫 | Book and section 書中章節 | YouTube | Files 檔案 |
 |---|---|---|---|---|
 | 01 | Water-particle orbits under a progressive wave (linear theory)<br>進行波作用下水粒子的運動軌跡（線性理論） | Book 1, Chapters 2 and 3 (Video Links 2.1 and 3.2, Web Link 3.3)<br>第一本第 2、3 章 | [English](https://youtu.be/OPRTm7fWfbs)<br>[中文](https://youtu.be/3F3lEQLzTSA) | [01_progressive_wave_particle_orbits](01_progressive_wave_particle_orbits) |
+| 02 | Ideal (potential) flow past a circular cylinder, with surface pressure coefficient<br>理想流（勢流）通過圓形斷面與表面壓力係數 | Book 1, Chapter 2 (Video Link 2.2)<br>第一本第 2 章 | (to be added) | [02_ideal_flow_past_cylinder](02_ideal_flow_past_cylinder) |
 
 Each folder holds the English video (`.mp4`), the Chinese video (`_zh.mp4`), a still frame of each
 (`.png`) and the script (`.py`). The videos are 1920 × 1080, 30 frames per second.
