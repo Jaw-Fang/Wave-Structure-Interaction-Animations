@@ -20,6 +20,7 @@ reproduced and changed.
 | 07 | Time-domain wave generation in a flume: piston wavemaker (sudden and ramped start), bottom displacement (tsunami-like) and inflow (undular bore)<br>斷面水槽的時間領域造波：造波板起動、底床抬升（類海嘯）與入流湧潮 | Book 1, Chapter 12 (Eqs. 12-29, 12-44, 12-72, 12-73; Figs. 12-6, 12-12 to 12-14)<br>第一本第 12 章 | [English](https://youtu.be/GNhiliShJFo)<br>[中文](https://youtu.be/oyv8iIqgnWw) | [07_time_domain_flume](07_time_domain_flume) |
 | 08 | Piston and flap wavemakers: progressive and evanescent waves, water-particle velocities<br>直推式與直擺式造波板：進行波、振盪波與水粒子速度 | Book 1, Chapter 5 (Eqs. 5-85 to 5-95, 5-113; Problem 1)<br>第一本第 5 章 | [English](https://youtu.be/c1HkWhoRWtw)<br>[中文](https://youtu.be/tH2z41SiHNw) | [08_wavemaker_evanescent](08_wavemaker_evanescent) |
 | 09 | Standing wave at a vertical wall, and reflection and transmission of waves at a step<br>直立壁前的駐波與波浪通過台階的反射與透射 | Book 1, Chapter 6 (Eqs. 6-15, 6-23 to 6-47; Fig. 6-9)<br>第一本第 6 章 | [English](https://youtu.be/7mcDTGnAg80)<br>[中文](https://youtu.be/05Bvc6PbFAQ) | [09_reflection_step](09_reflection_step) |
+| 10 | Wave radiation by an oscillating rectangular structure: surge and roll of a submerged body, heave of a surface-piercing body<br>結構物運動造波：水中結構物水平運動與轉動、水面結構物垂直運動 | Book 1, Chapter 8 (Sections 8.1 to 8.3; Figs. 8-2, 8-6, 8-8)<br>第一本第 8 章 | English（待補）<br>中文（待補） | [10_radiation_modes](10_radiation_modes) |
 
 Each folder holds the English video (`.mp4`), the Chinese video (`_zh.mp4`), a still frame of each
 (`.png`) and the script (`.py`). The videos are 1920 × 1080, 30 frames per second.
